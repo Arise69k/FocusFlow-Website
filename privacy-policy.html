@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for the FocusFlow productivity app.">
+  <meta name="robots" content="index,follow">
+  <title>FocusFlow Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; --ink:#25243a; --muted:#68677b; --violet:#6750b8; --line:#e9e5f3; --paper:#fbfaff; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    main { width:min(900px, calc(100% - 32px)); margin:48px auto; padding:clamp(24px,5vw,52px); background:#fff; border:1px solid var(--line); border-radius:24px; box-shadow:0 16px 50px rgba(44,35,82,.07); }
+    .eyebrow { color:var(--violet); text-transform:uppercase; letter-spacing:.12em; font-size:.76rem; font-weight:750; }
+    h1 { margin:.35rem 0 .35rem; font-size:clamp(2rem,5vw,3rem); line-height:1.12; letter-spacing:-.04em; }
+    .updated { margin:0 0 2rem; color:var(--muted); font-size:.94rem; }
+    h2 { margin:2.1rem 0 .55rem; font-size:1.25rem; letter-spacing:-.015em; }
+    p { margin:.6rem 0; }
+    ul { padding-left:1.35rem; }
+    li { margin:.4rem 0; }
+    a { color:var(--violet); text-underline-offset:3px; }
+    .note { padding:16px 18px; border:1px solid var(--line); border-radius:14px; background:#faf8ff; }
+    .contact { margin-top:2.2rem; padding:20px; border-radius:16px; background:#f5f1ff; }
+    footer { margin-top:2.5rem; padding-top:1.25rem; border-top:1px solid var(--line); color:var(--muted); font-size:.88rem; }
+    @media (max-width:560px) { main { margin:16px auto; border-radius:18px; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">FocusFlow</div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective date: 28 November 2026</p>
+  </header>
+
+  <p>This Privacy Policy explains how FocusFlow handles information when you use the FocusFlow Android productivity app. It covers the app's current features, including task management, Planner, Habits, account sign-in, profile details, reminders and cloud backup.</p>
+
+  <h2>1. Information we handle</h2>
+  <p><strong>Account information.</strong> When you create an account or sign in, Firebase Authentication processes the account details needed to authenticate you. Depending on your sign-in method, this can include your email address, authentication credentials and a Firebase account identifier. When Google sign-in is used, Google provides the account information needed for sign-in.</p>
+  <p><strong>Profile information.</strong> If you complete your profile, FocusFlow stores the nickname you provide and an optional profile picture that you choose. The selected picture is resized and encoded by the app, then stored with your profile in Cloud Firestore.</p>
+  <p><strong>Productivity information.</strong> FocusFlow handles the content you enter, including:</p>
+  <ul>
+    <li>Tasks, completion status, priority, category, due dates, reminder times and repeat settings.</li>
+    <li>Subtasks and their completion status.</li>
+    <li>Habit names, creation dates and habit check-in dates.</li>
+    <li>Planner event titles and scheduled dates.</li>
+  </ul>
+  <p><strong>App preferences and reminder settings.</strong> FocusFlow stores certain preferences on your device, such as app settings and notification sound preferences. Reminder scheduling information is used to deliver reminders you set.</p>
+  <p><strong>Support messages.</strong> If you contact FocusFlow by email, we receive the email address and the message or other information you choose to send. We use it to answer your question, verify account-deletion requests and provide support. Your email provider also processes the message and related delivery information.</p>
+  <p><strong>Technical information.</strong> Firebase Authentication may process technical information such as IP addresses and device or browser information to provide sign-in, account security and abuse prevention. Google describes this processing in its <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+
+  <h2>2. Where information is stored</h2>
+  <p><strong>On your device.</strong> Productivity information is stored locally in the app's Room database. App preferences are stored using Android app-private preferences.</p>
+  <p><strong>In Firebase.</strong> When you use a signed-in account, FocusFlow uses Firebase Authentication for sign-in and Cloud Firestore for your profile and cloud backup. The cloud backup can contain your tasks, subtasks, habits, habit check-ins and Planner entries so they can be synchronized or restored on another signed-in device.</p>
+  <p><strong>Guest use.</strong> You can use FocusFlow as a guest. Guest productivity information is stored locally on your device; cloud synchronization is available when you sign in.</p>
+
+  <h2>3. Android backup</h2>
+  <p>The current app build allows Android Auto Backup. Depending on your Android device, Google account and backup settings, Android may back up app-private data from your device. This system backup is controlled by Android and your device settings, separately from FocusFlow's Firebase cloud backup. See <a href="https://developer.android.com/identity/data/autobackup">Android Auto Backup</a> for details.</p>
+
+  <h2>4. How information is used</h2>
+  <p>FocusFlow uses information to:</p>
+  <ul>
+    <li>Create and manage your account and profile.</li>
+    <li>Save, display, organize and synchronize your tasks, habits and Planner entries.</li>
+    <li>Schedule reminders and show notifications you request.</li>
+    <li>Restore your cloud backup when you use the account on a supported device.</li>
+    <li>Protect account access, respond to support requests and maintain the app.</li>
+  </ul>
+  <p>FocusFlow does not sell your personal information. The current app does not use personal information to serve third-party advertising.</p>
+
+  <h2>5. Service providers and sharing</h2>
+  <p>FocusFlow uses Google Firebase services, including Firebase Authentication and Cloud Firestore, to provide account and cloud-sync features. Google processes information to operate these features, protect accounts and maintain the platform. Google sign-in is also available as an authentication option. Android system backup may be handled by Google or the device manufacturer according to your device settings. Email providers process messages sent to our support address. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a> for details about Google's services.</p>
+  <p>We do not sell personal information. Information may also be disclosed where required by applicable law or to protect the security and integrity of the service.</p>
+
+  <h2>6. Notifications and device permissions</h2>
+  <p>If you allow notifications and reminders, FocusFlow uses Android notification and alarm features to alert you at times you choose. The app may restore scheduled reminders after your device restarts. You can manage notification permission and relevant alarm settings in Android settings.</p>
+  <p>The current app build does not request location, contacts, microphone or camera permissions. When you add a profile picture, you choose an image using Android's system content picker.</p>
+
+  <h2>7. Data security</h2>
+  <p>FocusFlow uses Firebase services for account and cloud features and relies on Android's app sandbox for local app data. Data sent to Firebase is transmitted using the security protections provided by Google's Firebase platform. Keep your device and account credentials secure, and use the device security features available to you. No method of electronic storage or transmission can be guaranteed to be completely secure.</p>
+
+  <h2>8. Data retention and deletion</h2>
+  <p>Local productivity data remains on your device until you delete it, clear the app's data or remove the app, subject to Android backup settings. If you use a signed-in account, the cloud profile and backup remain associated with that account until they are deleted.</p>
+  <p>You can start account deletion in FocusFlow under <strong>Settings → Account &amp; Data → Delete Account</strong>. The in-app process is designed to delete the Firebase account, FocusFlow cloud profile and backup, and local tasks, subtasks, habits, habit history and Planner entries. You may be asked to sign in again before deletion for account security. If a deletion attempt reports an error, contact support so the request can be reviewed.</p>
+  <p>If you cannot access the app, use the external <a href="delete-account.html">FocusFlow account deletion request page</a>. You can submit a request by emailing <a href="mailto:focusflow.support9@gmail.com?subject=FocusFlow%20account%20and%20data%20deletion%20request">focusflow.support9@gmail.com</a> from the email address associated with your FocusFlow account. We may ask for reasonable information to verify that you control the account. Do not send your password. We will use the request details to verify and handle the request.</p>
+  <p>Removing the app from your device does not by itself delete a signed-in Firebase account or its cloud backup. Android system backups may also be governed by your Google and device backup settings.</p>
+
+  <h2>9. Children's privacy</h2>
+  <p>FocusFlow is a general productivity app and is not designed specifically to collect personal information from children. If you are a parent or guardian and believe a child has provided personal information in a way that raises a concern, contact us using the address below so we can review it.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>We may update this Privacy Policy when app features or data practices change. The effective date at the top of this page shows when it was last updated. Please review this page periodically.</p>
+
+  <section class="contact" aria-labelledby="contact-heading">
+    <h2 id="contact-heading" style="margin-top:0">11. Contact us</h2>
+    <p>For privacy questions, support or account/data deletion requests, contact FocusFlow at:</p>
+    <p><strong>Email:</strong> <a href="mailto:focusflow.support9@gmail.com">focusflow.support9@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>FocusFlow Privacy Policy · Effective 28 November 2026</p>
+  </footer>
+</main>
+</body>
+</html>
